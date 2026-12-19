@@ -36,7 +36,7 @@ th{color:var(--mu);font-weight:500;font-size:12px}
 <nav id="nav"></nav><main id="app"><p class="mu">Loading…</p></main>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
 <script>
-const SUPABASE_URL="PASTE_PROJECT_URL",SUPABASE_ANON_KEY="PASTE_ANON_PUBLIC_KEY";
+const SUPABASE_URL="https://hvrqrqojnivvmzjlwsrt.supabase.co",SUPABASE_ANON_KEY="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imh2cnFycW9qbml2dm16amx3c3J0Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTc2Nzk0MDAsImV4cCI6MjExMzI1NTQwMH0.zbv4wsfln1obM3tbudI9De4JYwrZBPq1fmdBq4ARxoc";
 const $=s=>document.querySelector(s),esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])),today=()=>new Date().toISOString().slice(0,10),nowT=()=>new Date().toTimeString().slice(0,5),n=x=>(+x||0).toLocaleString(),val=id=>$('#'+id).value;
 const DEPTS=['Content','SEO','Video','Photo','Web','Ads / Media','HR / Admin','Management'],PLAT=['Facebook','Instagram','TikTok','Meta Ads','Google Ads','Website','SEO'],TYPES=['Photo','Video','Reel','Post copy','Ad campaign','SEO task','Web task'],STAGES=['To do','In progress','Review','Done'],LATE='10:15';
 let db,me,adm=false,sup=false,CUR=null,tab='att',ft='inv',pend=false,subs={};
